@@ -19,4 +19,5 @@ If you have any questions, just ask via [Discussions](https://github.com/ShortDe
  - Copy the `Resources/values/strings.xml` into a new folder like `Resources/values-de/strings.xml` and translate the individual strings.
  - Copy the `Assets/en/*.html` files into a new folder like `Assets/de/` and translate.
  - Add yourself to the `CREDITS.md` file! 
+ - Add the added language to `README.md`
  - Open a PullRequest for everything
