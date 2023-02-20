@@ -1,7 +1,7 @@
 This guide will explain you how you can contribute to this project!
 
 ## What you could improve:
- - 🐞 Report bugs / feature requests
+ - 🐞 [Report bugs / feature requests](https://github.com/ShortDevelopment/Nearby-Sharing-Windows/issues)
  - 🌍 [Add Translation](#add-translation)
  - 📖 Better documentation (e.g. FAQ)
  - 📱 UI / UX improvements
@@ -14,6 +14,11 @@ If you have any questions, just ask via [Discussions](https://github.com/ShortDe
 ***
 
 ## Add Translation
+
+> **Note**   
+> Make sure to choose the right language code!   
+> https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry
+
  - Fork repo on GitHub
  - Replace all following `de`s with your language code!
  - Copy the `Resources/values/strings.xml` into a new folder like `Resources/values-de/strings.xml` and translate the individual strings.
