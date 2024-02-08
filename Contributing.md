@@ -9,13 +9,13 @@ This guide will explain you how you can contribute to this project!
 
 ## How to
 Look at the subpages in the navigation bar on the side.   
-If you have any questions, just ask via [Discussions](https://github.com/ShortDevelopment/Nearby-Sharing-Windows/discussions) or [Discord](https://discord.gg/ArFA3Nymr2)!
+If you have any questions, just ask via [Discord](https://discord.gg/ArFA3Nymr2)!
 
 ***
 
 ## Add Translation
 
-> **Note**   
+> [!IMPORTANT]   
 > Make sure to choose the right language code!   
 > https://www.iana.org/assignments/language-subtag-registry/language-subtag-registry
 
