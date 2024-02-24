@@ -5,6 +5,7 @@ This guide will explain you how you can contribute to this project!
  - 🌍 [Add Translation](#add-translation)
  - 📖 Better documentation (e.g. FAQ)
  - 📱 UI / UX improvements
+ - Fix [`good first issue`](https://github.com/nearby-sharing/android/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue)
  - ...
 
 ## How to
