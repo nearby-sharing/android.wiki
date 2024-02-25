@@ -22,8 +22,8 @@ If you have any questions, just ask via [Discord](https://discord.gg/ArFA3Nymr2)
 
  - Fork repo on GitHub
  - Replace all following `de`s with your language code!
- - Copy the `Resources/values/strings.xml` into a new folder like `Resources/values-de/strings.xml` and translate the individual strings.
- - Copy the `Assets/en/*.html` files into a new folder like `Assets/de/` and translate.
- - Add yourself to the `CREDITS.md` file! 
- - Add the added language to `README.md`
- - Open a PullRequest for everything
+ - In the `src` directory
+   - Copy the `Resources/values/strings.xml` into a new folder like `Resources/values-de/strings.xml` and translate the individual strings.
+   - Copy the `Assets/en/*.html` files into a new folder like `Assets/de/` and translate.
+ - Add yourself to the `CREDITS.md` file!
+ - Open one PullRequest for all your changes
