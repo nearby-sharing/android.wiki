@@ -1,16 +1,17 @@
 This guide will explain you how you can contribute to this project!
 
-## What you could improve:
+## What to do
  - 🐞 [Report bugs / feature requests](https://github.com/ShortDevelopment/Nearby-Sharing-Windows/issues)
  - 🌍 [Add Translation](#add-translation)
  - 📖 Better documentation (e.g. FAQ)
- - 📱 UI / UX improvements
- - Fix [`good first issue`](https://github.com/nearby-sharing/android/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue)
- - ...
+ - 📱 UI / UX improvements (Xamarin c# android)
+ - 👨‍💻 Improve libCdp (.NET c#)
+
+## Where to start
+- Have a look at [good first issue](https://github.com/nearby-sharing/android/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue)
 
 ## How to
-Look at the subpages in the navigation bar on the side.   
-If you have any questions, just ask via [Discord](https://discord.gg/ArFA3Nymr2)!
+- If you have any questions, just ask via [Discord](https://discord.gg/ArFA3Nymr2)!
 
 ***
 
