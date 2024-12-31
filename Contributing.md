@@ -8,7 +8,7 @@ This guide will explain you how you can contribute to this project!
  - 👨‍💻 Improve libCdp (.NET c#)
 
 ## Where to start
-- Have a look at [good first issue](https://github.com/nearby-sharing/android/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue)
+- Have a look at [good first issue](https://github.com/nearby-sharing/android/issues?q=is%3Aissue+is%3Aopen+label%3A%22good+first+issue")
 
 ## How to
 - If you have any questions, just ask via [Discord](https://discord.gg/ArFA3Nymr2)!
